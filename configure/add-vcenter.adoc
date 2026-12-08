@@ -41,7 +41,7 @@ X509v3 extensions:
 * 詳細については、VMware のドキュメントを参照してください：
 +
 ** https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/vsphere-authentication/vsphere-security-certificates/certificate-requirements-for-different-solution-paths.html["異なる解決策パスのvSphere証明書の要件"]
-** https://knowledge.broadcom.com/external/article/316601/replace-vcenter-machine-ssl-certificate.html["vCenter マシン SSL 証明書をカスタム認証局署名証明書に置き換える"]
+** https://techdocs.broadcom.com/["vCenter マシン SSL 証明書をカスタム認証局署名証明書に置き換える"]
 ** https://knowledge.broadcom.com/external/article/406282/error-subject-alternate-name-san-field-d.html["エラー：Subject Alternate Name（SAN）フィールドにPNIDが含まれていません。有効な証明書を提供してください"]
 
 

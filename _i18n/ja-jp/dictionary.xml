@@ -1904,7 +1904,6 @@ ESXiホストでマッピングされたLUNへのLUNアクセスをチェック�
   <block id="dbabfcb48125f6c3a069313029fdada8" category="list-text">詳細については、VMware のドキュメントを参照してください：</block>
   <block id="381b5a0822c9882ced35624a3338ea81" category="inline-link">異なる解決策パスのvSphere証明書の要件</block>
   <block id="bab39c0d7f700e0dbd68e4761a2c9ac4" category="inline-link">vCenter マシン SSL 証明書をカスタム認証局署名証明書に置き換える</block>
-  <block id="81c3c30e39dc6db9cf179ead4dc53c00" category="list-text"><block ref="81c3c30e39dc6db9cf179ead4dc53c00" category="inline-link-rx"></block></block>
   <block id="4ce004ede8d7c5a94bcc602e81d0dd46" category="inline-link">エラー：Subject Alternate Name（SAN）フィールドにPNIDが含まれていません。有効な証明書を提供してください</block>
   <block id="e124d9a97cf59877517198f1cf0f104c" category="list-text"><block ref="e124d9a97cf59877517198f1cf0f104c" category="inline-link-rx"></block></block>
   <block id="608710d42ef8659d2d9da02848081770" category="paragraph">前の手順で移行ジョブから返された「id」値を使用します。ジョブが完了したら、ジョブ応答の移行レポートを確認します。</block>
@@ -3237,4 +3236,5 @@ ESXiホストでマッピングされたLUNへのLUNアクセスをチェック�
   <block id="f12b92f1d5668f1f94a0ad1f11f6cfe8" category="list-text"><block ref="c3933049d26fccba0396e7760f0fba06" prefix="" category="inline-code"></block></block>
   <block id="885d21dec9edfd9e47c0de1b52512a21" category="list-text">VM をvCenter Server から削除します。<block ref="f91a993b6f6c788bbf2a6ee8baba0206" category="inline-link-rx"></block>を参照してください。</block>
   <block id="6e0fe697d4f7df604cb13a3a0b92121e" category="list-text">仮想マシンを削除するには、<block ref="f91a993b6f6c788bbf2a6ee8baba0206" category="inline-link-rx"></block>を参照してください。</block>
+  <block id="4694fee56714924393612e90d5b5962f" category="list-text"><block ref="4694fee56714924393612e90d5b5962f" category="inline-link-rx"></block></block>
 </blocks>
